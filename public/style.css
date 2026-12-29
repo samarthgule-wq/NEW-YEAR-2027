@@ -1,0 +1,68 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root {
+    --gold: #eac77c;
+    --light-gold:#fff0c2;
+    --background: #080914;
+    --white: #ffffff;
+}
+
+body {
+    min-height:100vh;
+    background:var(--background);
+    color:var(--white);
+    font-family: "outfit", sans-serif;
+    overflow: hidden;
+}
+
+#fireworks {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+}
+
+.ambient-glow {
+    position: fixed;
+    width: 650px;
+    height: 650px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(
+        circle,
+        rgba(190, 139, 51, 0.12),
+        transparent 70%
+    );
+    pointer-events: none;
+    z-index: 0;
+}
+
+
+.screen {
+    position: fixed;
+    inset:0;
+    width: 100%;
+    min-height: 100%;
+
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 2;
+    text-align: center;
+    padding:25px;
+}
+
+.hidden {
+    display: non !important;
+}
+
+
