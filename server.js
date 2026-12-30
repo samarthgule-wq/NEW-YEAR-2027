@@ -6,11 +6,14 @@ const path = require("path");
 const app = express();
 const PORT = 3000;
 
-// Middleware
 app.use(express.json());
 app.use(express.static(path.join(__dirname, "public")));
 
-// Create database folder and database
+app.get("/freesound_community-fireworks-29629.mp3", (req, res) => {
+    res.sendFile(path.join(__dirname, "freesound_community-fireworks-29629.mp3"));
+});
+
+
 const fs = require("fs");
 
 const databaseFolder = path.join(__dirname, "database");
@@ -23,7 +26,7 @@ const db = new Database(
     path.join(databaseFolder, "newyear.db")
 );
 
-// Create visitors table
+
 db.prepare(`
     CREATE TABLE IF NOT EXISTS visitors (
         id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -34,14 +37,12 @@ db.prepare(`
 
 console.log("SQLite database connected successfully!");
 
-// API: Save visitor name
+
 app.post("/api/visitors", (req, res) => {
 
     try {
 
-        const { name } = req.body;
-
-        // Validate name
+        const { name } = req.body || {};
         if (!name || typeof name !== "string") {
             return res.status(400).json({
                 success: false,
@@ -58,7 +59,7 @@ app.post("/api/visitors", (req, res) => {
             });
         }
 
-        // Save to SQLite
+        
         const result = db.prepare(`
             INSERT INTO visitors (name)
             VALUES (?)
@@ -82,7 +83,7 @@ app.post("/api/visitors", (req, res) => {
     }
 });
 
-// API: Get visitor count
+
 app.get("/api/visitors/count", (req, res) => {
 
     const result = db.prepare(`
@@ -95,7 +96,7 @@ app.get("/api/visitors/count", (req, res) => {
     });
 });
 
-// Start server
+
 app.listen(PORT, () => {
 
     console.log(`Server running at http://localhost:${PORT}`);

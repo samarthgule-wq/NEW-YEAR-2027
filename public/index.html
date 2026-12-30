@@ -14,23 +14,46 @@
 
     <link rel="stylesheet" href="style.css">
 
-    <!-- Google Fonts -->
+    
     <link rel="preconnect" href="https://fonts.googleapis.com">
 
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap"
           rel="stylesheet">
 
-    <!-- GSAP animation library -->
+    
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/gsap.min.js"></script>
 
 </head>
 
 <body>
 
-    <!-- Animated background -->
+    
     <canvas id="fireworks"></canvas>
 
     <div class="ambient-glow"></div>
+
+    <div class="watermark-layer" aria-hidden="true">
+        <span class="watermark-item wm-1">kk dd vloger</span>
+        <span class="watermark-item wm-2">kk dd vloger</span>
+        <span class="watermark-item wm-3">kk dd vloger</span>
+        <span class="watermark-item wm-4">kk dd vloger</span>
+        <span class="watermark-item wm-5">kk dd vloger</span>
+        <span class="watermark-item wm-6">kk dd vloger</span>
+        <span class="watermark-item wm-7">kk dd vloger</span>
+        <span class="watermark-item wm-8">kk dd vloger</span>
+        <span class="watermark-item wm-9">kk dd vloger</span>
+        <span class="watermark-item wm-10">kk dd vloger</span>
+        <span class="watermark-item wm-11">kk dd vloger</span>
+        <span class="watermark-item wm-12">kk dd vloger</span>
+        <span class="watermark-item wm-13">kk dd vloger</span>
+        <span class="watermark-item wm-14">kk dd vloger</span>
+        <span class="watermark-item wm-15">kk dd vloger</span>
+        <span class="watermark-item wm-16">kk dd vloger</span>
+        <span class="watermark-item wm-17">kk dd vloger</span>
+        <span class="watermark-item wm-18">kk dd vloger</span>
+    </div>
+
+    <audio id="fireworksAudio" src="/freesound_community-fireworks-29629.mp3" loop preload="auto"></audio>
 
     <!-- SCREEN 1 -->
     <section id="introScreen" class="screen intro-screen">
@@ -69,6 +92,18 @@
                 TAP ANYWHERE TO BEGIN YOUR CELEBRATION
             </p>
 
+            <div class="youtube-visit-wrap">
+                <a
+                    href="https://youtube.com/@kk_dd_vloger?si=hp4KhM3RzaFKClEv"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="youtube-visit-link"
+                >
+                    <span>▶ Visit kk dd vloger on YouTube</span>
+                    <span class="yt-arrow">→</span>
+                </a>
+            </div>
+
         </div>
 
         <div class="bottom-label">
@@ -78,7 +113,7 @@
     </section>
 
 
-    <!-- SCREEN 2 -->
+  
     <section id="greetingScreen"
              class="screen greeting-screen hidden">
 
@@ -107,7 +142,7 @@
             </p>
 
 
-            <!-- Name form -->
+            
             <div id="nameSection" class="name-section">
 
                 <label for="visitorName">
@@ -139,23 +174,131 @@
             </div>
 
 
-            <!-- Personalized greeting -->
-            <div id="personalGreeting"
-                 class="personal-greeting hidden">
+           
+           
+<!-- PERSONALIZED EMOTIONAL GREETING -->
 
-                <p id="welcomeName"></p>
+<div id="personalGreeting"
+     class="personal-greeting hidden">
 
-                <p class="wish-text">
-                    May this year bring you happiness,
-                    success, beautiful memories and
-                    everything your heart wishes for.
+    <div class="greeting-badge">
+        ✨ A SPECIAL MESSAGE FOR YOU ✨
+    </div>
+
+    <h2 id="welcomeName"></h2>
+
+    <h3 class="emotional-heading">
+        A New Chapter Begins...
+    </h3>
+
+    <div class="message-content">
+
+        <p>
+            As you step into 2027, take a moment
+            to remember how far you have come.
+            Every smile, every struggle, every
+            failure and every little achievement
+            has made you the person you are today.
+        </p>
+
+        <p>
+            Never regret the difficult days.
+            They made you stronger. Never
+            underestimate your small steps.
+            They brought you closer to your dreams.
+        </p>
+
+        <div class="message-divider"></div>
+
+        <h3 class="emotional-heading">
+            My Wishes for You ❤️
+        </h3>
+
+        <p>
+            May this year bring peace to your heart,
+            strength to your soul, courage to chase
+            your dreams and countless reasons to smile.
+        </p>
+
+        <p>
+            May every door of opportunity open for you.
+            May your hard work turn into success,
+            your prayers turn into blessings and
+            your dreams become reality.
+        </p>
+
+        <p>
+            When life becomes difficult, may you find
+            the courage to stand again. When you feel
+            lost, may you find a new direction.
+            And when you succeed, may you always
+            remain humble and grateful.
+        </p>
+
+        <div class="message-divider"></div>
+
+        <h3 class="emotional-heading">
+            Believe in Yourself!
+        </h3>
+
+        <p>
+            Don't compare your journey with anyone
+            else's. Your time will come. Keep learning,
+            keep growing, keep believing and never
+            give up on the person you want to become.
+        </p>
+
+        <h2 class="your-year">
+            2027 IS YOUR YEAR!
+        </h2>
+
+        <p class="final-wish">
+            Wishing you 365 days of happiness,
+            12 months of success, 52 weeks of growth
+            and endless moments of love and blessings.
+        </p>
+
+        <h3 class="final-message">
+            Stay Blessed. Stay Strong.
+            Keep Shining. ✨
+        </h3>
+
+        <div class="message-divider"></div>
+
+        <h3 class="emotional-heading">
+            Warm Wishes from kk dd vloger ✨
+        </h3>
+
+        <p class="creator-wishes">
+            Thank you for celebrating this special moment with us!
+            From kk dd vloger, we send you our warmest New Year wishes —
+            may 2027 bring endless happiness, good health, success,
+            and unforgettable memories to you and your loved ones.
+        </p>
+
+        <p class="signature">
+            WITH WARM LOVE AND BEST WISHES — KK DD VLOGER ❤️
+        </p>
+
+    </div>
+
+</div>
+
+            <div class="youtube-visit-wrap greeting-youtube-wrap">
+                <p class="youtube-visit-note">
+                    Don't forget to visit our YouTube channel for more moments &amp; vlogs!
                 </p>
-
-                <p class="signature">
-                    WITH LOVE & BEST WISHES
-                </p>
-
+                <a
+                    href="https://youtube.com/@kk_dd_vloger?si=hp4KhM3RzaFKClEv"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="youtube-visit-link"
+                >
+                    <span>▶ Visit kk dd vloger on YouTube</span>
+                    <span class="yt-arrow">→</span>
+                </a>
             </div>
+
 
         </div>
 
