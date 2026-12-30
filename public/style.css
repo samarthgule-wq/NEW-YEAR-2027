@@ -76,6 +76,7 @@ body {
 
 
 .intro-screen {
+    cursor: pointer;
     background:
         radial-gradient(
             ellipse at center,
@@ -200,12 +201,12 @@ body {
 }
 
 .tap-hint {
-    margin-top: 25px;
+    margin-top: 45px;
 
-    font-size: 9px;
-    letter-spacing: 3px;
+    font-size: 11px;
+    letter-spacing: 3.5px;
 
-    color: rgba(255, 255, 255, 0.4);
+    color: var(--light-gold);
 }
 
 

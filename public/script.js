@@ -4,8 +4,6 @@ const introScreen = document.getElementById("introScreen");
 
 const greetingScreen = document.getElementById("greetingScreen");
 
-const enterBtn = document.getElementById("enterBtn");
-
 const nameForm = document.getElementById("nameForm");
 
 const visitorName = document.getElementById("visitorName");
@@ -161,7 +159,7 @@ window.addEventListener("load", () => {
         delay: 0.7
     });
 
-    gsap.from(".enter-button", {
+    gsap.from(".tap-hint", {
         opacity: 0,
         y: 20,
         duration: 1,
@@ -252,13 +250,9 @@ function enterCelebration() {
 
 
 
-enterBtn.addEventListener("click", enterCelebration);
-
-
-
 introScreen.addEventListener("click", (event) => {
 
-    if (!enterBtn.contains(event.target) && !event.target.closest(".youtube-visit-link")) {
+    if (!event.target.closest(".youtube-visit-link")) {
         enterCelebration();
     }
 
