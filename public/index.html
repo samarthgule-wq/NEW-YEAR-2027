@@ -1,102 +1,172 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>New Year Celebration 2027</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap" rel="stylesheet">
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/gsap.min.js"></script>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#080914">
+
+    <title>New Year Celebration 2027</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- GSAP animation library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/gsap.min.js"></script>
+
 </head>
+
 <body>
+
+    <!-- Animated background -->
     <canvas id="fireworks"></canvas>
+
     <div class="ambient-glow"></div>
-    <section id="introscreen" class="screen intro-screen">
+
+    <!-- SCREEN 1 -->
+    <section id="introScreen" class="screen intro-screen">
+
         <div class="top-label">
             A NEW BEGINNING
         </div>
-        <div class="intro content">
+
+        <div class="intro-content">
+
             <p class="small-heading">
                 THE FINAL MOMENTS OF
             </p>
+
             <h1 class="year-title">
                 2026
             </h1>
-            <div class="gold-line">
-                <p class="intro message">
-                    A year of memories.<br> A moment of magic.
-                </p>
-                <button id="enterBtn" class="enter-button">
-                    <span>TAP TO ENTER</span>
-                    <span class="arrow">-></span>
-                </button>
-                <p class="tap-hint">
-                    TAP ANYWHERE TO BEGIN YOUR CELEBRATION
-                </p>
-            </div>
-            <div class="bottom-label">
-                MADE FOR NEW BEGINNINGS
-            </div>
+
+            <div class="gold-line"></div>
+
+            <p class="intro-message">
+                A year of memories.
+                <br>
+                A moment of magic.
+            </p>
+
+            <button id="enterBtn" class="enter-button">
+
+                <span>TAP TO ENTER</span>
+
+                <span class="arrow">→</span>
+
+            </button>
+
+            <p class="tap-hint">
+                TAP ANYWHERE TO BEGIN YOUR CELEBRATION
+            </p>
+
         </div>
+
+        <div class="bottom-label">
+            MADE FOR NEW BEGINNINGS
+        </div>
+
     </section>
-    <section id="greetingscreen"
-    class="screen greeting-screen hidden">
-        <div  class="greeting-content">
+
+
+    <!-- SCREEN 2 -->
+    <section id="greetingScreen"
+             class="screen greeting-screen hidden">
+
+        <div class="greeting-content">
+
             <p class="greeting-overline">
                 WISHING YOU A BEAUTIFUL YEAR AHEAD
             </p>
-        <h1 class="greeting-overline">
-            HAPPY NEW YEAR!!!!......
-        </h1>
 
-        <h2 class="new-year-number">
-            2027...
-        </h2>
+            <h1 class="happy-title">
 
-        <div class="gold-line"></div>
+                HAPPY NEW YEAR
+
+            </h1>
+
+            <h2 class="new-year-number">
+                2027
+            </h2>
+
+            <div class="gold-line"></div>
+
             <p class="greeting-description">
-                New Dreams. New Hopes.<br>Endless possibilities.
+                New dreams. New hopes.
+                <br>
+                Endless possibilities.
             </p>
 
+
+            <!-- Name form -->
             <div id="nameSection" class="name-section">
+
                 <label for="visitorName">
-                    WHAT SHOULD WE CALL YOU?...!
+                    WHAT SHOULD WE CALL YOU?
                 </label>
 
-                <from id="nameFrom">
-                    <iput
-                    type="text"
-                    id="visitorname"
-                    placeholder="Enter your name..."
-                    maxlength="20"
-                    minlength="2"
-                    autocomplete="given-name"
-                    required
+                <form id="nameForm">
+
+                    <input
+                        type="text"
+                        id="visitorName"
+                        placeholder="Enter your name..."
+                        maxlength="50"
+                        minlength="2"
+                        autocomplete="given-name"
+                        required
                     >
+
                     <button type="submit" id="submitBtn">
-                        Continue ->
+
+                        Continue →
+
                     </button>
-                </from>
+
+                </form>
+
                 <p id="statusMessage"></p>
+
             </div>
-            <div id="personalGreeting" class="personal-greeting hidden">
-                <p id="WelcomeName"></p>
+
+
+            <!-- Personalized greeting -->
+            <div id="personalGreeting"
+                 class="personal-greeting hidden">
+
+                <p id="welcomeName"></p>
+
                 <p class="wish-text">
                     May this year bring you happiness,
-                    success, beautiful memories  and everything your heart wishes for.
+                    success, beautiful memories and
+                    everything your heart wishes for.
                 </p>
+
                 <p class="signature">
-                    WITH LOVE AND BEST WISHEs
+                    WITH LOVE & BEST WISHES
                 </p>
+
             </div>
+
         </div>
+
         <div class="footer">
-            MAKE EVERY MOVMENT COUNT  .  2027
+            MAKE EVERY MOMENT COUNT · 2027
         </div>
+
     </section>
+
     <script src="script.js"></script>
+
 </body>
+
 </html>
