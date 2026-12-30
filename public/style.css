@@ -62,7 +62,345 @@ body {
 }
 
 .hidden {
-    display: non !important;
+    display: none !important;
 }
 
+.intro-screen {
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(35, 32, 49, 0.5),
+            transparent 65%
+        ),
+        #080914;
+}
 
+.top-label,
+.bottom-label {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: rgba(255, 255, 255, 0.5);
+    white-space: nowrap;
+}
+
+.top-label{
+    top: 45px;
+}
+
+.bottom-label{
+    bottom: 35px;
+}
+
+.intro-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.small-heading{
+    font-size: 12px;
+    letter-spacing: 7px;
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+.year-title{
+    font-family: "Cormorant Garamond",
+    serif;
+        font-size: clamp(110px, 20vm, 220px);
+        font-weight: 400;
+        line-height: 1;
+
+        letter-spacing: 8px;
+
+        background: linear-gradient(
+            180deg,
+            #fff5d8 0%,
+            #eac77c 45%,
+            #98703a 100%
+        );
+
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+
+        filter: drop-shadow(
+            0 0 30px rgba(234, 199, 124, 0.2)
+        );
+}
+
+.gold-line{
+    width: 90px;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        transperant,
+        var(--gold),
+        transparent
+    );
+
+    margin: 25px auto;
+}
+
+.intro-message{
+    font-family: "Coromorant Garamond",
+serif;
+    font-size: 23px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.8);
+
+}
+
+.enter-button {
+    margin-top: 50px;
+    padding: 17px 30px;
+    border: 1px solid rgba(234, 199, 124, 0.6);
+    background: rgba(234, 199, 124, 0.05);
+    color: var(--light-gold);
+    font-size: 11px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: all 0.4s ease;
+}
+
+.enter-button:hover{
+    background: var(--gold);
+    color: #111;
+    box-shadow: 0 0 35px rgba(234, 199, 124, 0.3);
+    transform: translateY(-3px);
+}
+
+.arrow{
+    font-size: 20px;
+
+}
+
+.enter-button:hover{
+    background: var(--gold);
+    color: #111;
+    box-shadow: 0 0 35px rgba(234, 199, 124,0.3);
+    transform: translateY(-3px);
+}
+
+.arrow{
+    font-size: 25px;
+
+}
+
+.tap-hint{
+    margin: top 25px;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.greeting-screen{
+    background: rgba(8, 9, 20, 0.2);
+}
+
+.greeting-content{
+    width: 100%;
+    max-width: 750px;
+}
+.greeting-overline{
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: var(--gold);
+    margin-bottom: 20px;
+}
+
+.happy-title{
+    font-family: "Cormorant Garamond", 
+serif;
+    font-size: clamp(37px, 8vm, 78px);
+    font-weight: 500;
+    letter-spacing: 5px;
+    background: linear-gradient(
+        180deg,
+        #fff8df,
+        #d5a951
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.new-year-number{
+    font-family: "Cormorant Garamond"
+serif;
+    font-family: "Cormorant Garamond",
+serif;
+    font-size: clamp(100px, 19vm, 180px);
+    font-weight: 400;
+    line-height: 1;
+    color: var(--gold);
+    text-shadow: 0 0 20px rgba(234, 199, 124, 0.3),
+    0 0 60px rgba(234, 199, 124, 0.1);
+}
+
+.greeting-description{
+    font-family: "Cormorant Garamond",
+serif;
+    font-size: 23px;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.name-section label{
+    display: block;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+#nameForm{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+#visitorName{
+    width: 260px;
+    padding: 15px;
+    border: 1px solid rgba(234, 199, 124, 0.4);
+    outline: none;
+    background: rgba(255, 255, 255, 0.05);
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    border-radius: 2px;
+}
+
+#visitorName:focus{
+    border-color: var(--gold);
+}
+
+#visitorName::placeholder{
+    color: rgba(255, 255, 255, 0.4);
+}
+
+#submitBtn{
+    padding: 0 22px;
+    background: var(--gold);
+    color: #101018;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-family: inherit;
+    transition: 0.3s;
+}
+
+#submitBtn:hover{
+    background: var(--light-gold);
+    box-shadow: 0 0 25px rgba(234, 199, 124, 0.3);
+}
+
+#submitBtn:disabled{
+    opacity: 0.6;
+    cursor: wait;
+}
+
+#statusMessage{
+    margin-top: 12px;
+    font-size: 12px;
+    color: var(--gold);
+}
+
+#welcomeName{
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(32px, 6vm, 50px);
+    color: var(--gold);
+}
+
+.wish-text{
+    margin: 20px auto ;
+    max-width: 500px;
+    font-size: 15px;
+    line-height: 1.8px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.signature{
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: var(--gold);
+    margin-top: 30px;
+}
+
+.footer{
+    position: absolute;
+    bottom: 35px;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: rgba(255, 255, 255, 0.4);
+}
+
+@media(max-width: 600px){
+    .top-label{
+        top: 30px;
+    }
+
+    .bottom-label{
+        bottom: 25px;
+    }
+
+    .small-heading{
+        font-size: 9px;
+        letter-spacing: 4px;
+    }
+
+    .intro-message{
+        font-size: 20px;
+    }
+
+    .happy-title{
+        letter-spacing: 2px;
+
+    }
+
+    .greeting-overline{
+        font-size: 8px;
+        letter-spacing: 3px;
+    }
+
+    #nameForm{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #submitBtn{
+        width: 100%;
+        max-width: 300px;
+        padding: 15px;
+    }
+
+    .greeting-content{
+        padding: 10px;
+    }
+
+    .footer{
+        font-size: 8px;
+        bottom: 20px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce){
+    *,
+    *::before,
+    *::after{
+        scroll-behavior: auto !important;
+        animation: 0.01ms !important;
+        transition-duration: 0.01s !important;
+    }
+    
+}
