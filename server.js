@@ -16,10 +16,10 @@ app.get("/freesound_community-fireworks-29629.mp3", (req, res) => {
 
 const fs = require("fs");
 
-const databaseFolder = path.join(__dirname, "database");
+const databaseFolder = process.env.RAILWAY_VOLUME_MOUNT_PATH || path.join(__dirname, "database");
 
 if (!fs.existsSync(databaseFolder)) {
-    fs.mkdirSync(databaseFolder);
+    fs.mkdirSync(databaseFolder, { recursive: true });
 }
 
 const db = new Database(
@@ -68,7 +68,7 @@ app.post("/api/visitors", (req, res) => {
         res.status(201).json({
             success: true,
             message: "Visitor saved successfully!",
-            visitorId: result.lastInsertRowid,
+            visitorId: Number(result.lastInsertRowid),
             name: cleanName
         });
 
@@ -79,6 +79,30 @@ app.post("/api/visitors", (req, res) => {
         res.status(500).json({
             success: false,
             message: "Something went wrong."
+        });
+    }
+});
+
+
+app.get("/api/visitors", (req, res) => {
+
+    try {
+        const visitors = db.prepare(`
+            SELECT id, name, created_at
+            FROM visitors
+            ORDER BY id DESC
+        `).all();
+
+        res.json({
+            success: true,
+            total: visitors.length,
+            visitors
+        });
+    } catch (error) {
+        console.error("Database error:", error);
+        res.status(500).json({
+            success: false,
+            message: "Unable to fetch visitors."
         });
     }
 });

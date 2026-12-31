@@ -437,7 +437,7 @@ function stopContinuousBlast() {
 
 document.addEventListener("pointerdown", (event) => {
 
-    if (event.target.closest("input, textarea, select")) return;
+    if (event.target.closest("input, textarea, select, button")) return;
 
     initWebAudioBuffer();
 
